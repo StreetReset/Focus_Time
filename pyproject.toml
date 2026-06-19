@@ -1,0 +1,17 @@
+[project]
+name = "focus-timer"
+version = "0.1.0"
+description = "Terminal-style desktop focus timer."
+requires-python = ">=3.12"
+dependencies = [
+    "customtkinter>=5.2.2",
+]
+
+[dependency-groups]
+dev = [
+    "pillow>=10.4.0",
+    "pyinstaller>=6.21.0",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# uv
+.python-version
+
+# PyInstaller
+build/
+dist/
+*.exe
+*.dll
+*.manifest
+*.spec.bak
+
+# Local app data
+focus_timer_data.json
+dist/focus_timer_data.json
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.old
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Packaging metadata
+*.egg-info/
+pip-wheel-metadata/
